@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# python (snapshot generation is offline; the venv/cache are not committed)
+model/.venv/
+__pycache__/
+*.py[oc]
+
+# editor / os
+.DS_Store
+.vscode/
+*.local

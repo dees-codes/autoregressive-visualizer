@@ -1,0 +1,6 @@
+[
+  { "id": "capital", "prompt": "What is the capital of France?" },
+  { "id": "weather", "prompt": "Hi, how's the weather in Sterling?" },
+  { "id": "who",     "prompt": "Who are you?" },
+  { "id": "haiku",   "prompt": "Write a haiku about the ocean." }
+]

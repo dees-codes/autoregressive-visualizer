@@ -1,0 +1,5 @@
+# Offline snapshot generation only — NOT needed to run or deploy the app.
+# CPU-only; greedy decoding of a few short prompts runs in well under a minute.
+torch>=2.2,<2.5
+transformers>=4.40
+# (tokenizers, safetensors, numpy are pulled in transitively)
